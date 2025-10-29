@@ -354,7 +354,7 @@ console.log(sortedUsers);
 ```
 
 ### Question 18: sortUsersByName
-And finally, `sortUsersByName`, which uses the same user objects from the previous function, but sorts by the `name` property instead. This is tricky! The default `.sort` behavior does do alphabetical orders, but you're comparing objects! You can't just use the default behavior, you have to use a callback. Keep your wits about you, and remember how `.sort`'s callback actually sorts things (negative, 0, positive). And of course, do not modify the original array!
+And finally, `sortUsersByName`, which uses the same user objects from the previous function, but sorts by the `name` property instead. This is tricky! The default `.sort` behavior does do alphabetical orders, but you're comparing objects! You can't just use the default behavior, you have to use a callback. Keep your wits about you, and remember how `.sort`'s callback actually sorts things (negative, 0, positive). And of course, do not modify ?the original array!
 
 ## Modify
 Looks like someone didn't get the memo about the new array methods in `modify.js`. They've written some code that uses loops. Refactor the code to use the array methods you learned today. Make sure to use the right one though!
